@@ -1,0 +1,19 @@
+<div class="container d-flex justify-content-around">
+<div class="row pt-5 pb-5 g-5">
+@for (item of course; track item.id) {
+ 
+    <div class="col-4">
+     <div class="card" style="width: 18rem;height: fit-content;">
+  <img src="{{item.image}}" class="card-img-top imga" alt="profile">
+  <div class="card-body">
+    <h5 class="card-title">{{item.title}}</h5>
+    <p class="card-text">{{item.description}}</p>
+    <a href="#" class="btn btn-primary">Go somewhere</a>
+  </div>
+</div>
+    </div>
+} @empty {
+<li>There are no items.</li>
+}
+</div>
+</div>
